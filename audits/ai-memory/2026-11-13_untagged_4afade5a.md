@@ -35,7 +35,8 @@ revision so anyone can choose how to run it; it is not a judgement of the author
 - **A second read, not a fresh audit.** A first reviewer (an AI assistant) read this revision on 2026-11-11. The second
   reviewer re-checked that reviewer's material findings against the same commit. **The first reviewer's full report
   was not available to the second reviewer, only a shortened edition of it.** Where the readings differ, both are
-  given.
+  given. The full report was compared with this page on 2026-11-16
+  ([From the long original](#from-the-long-original-2026-11-16)).
 - **As text, nothing run.** Files were read through the GitHub API at `4afade5a`. Nothing was installed, built or run.
 - **Labels.** **FACT**: read at `4afade5a`, with path and line. **INFERENCE**: reasoned, not observed running.
 
@@ -124,6 +125,13 @@ revision so anyone can choose how to run it; it is not a judgement of the author
   only imports `AGENTS.md`.
 - Nothing read here asks an agent to bypass permissions on its own or to send data elsewhere. The bypass in section 3 is
   a flag a person passes.
+
+## From the long original (2026-11-16)
+
+On 2026-11-16 the first reviewer's full report (the long original) was compared with this page by an AI helper
+(Claude Code). **It agrees with every finding here.** It places `apply_yolo` at about lines 608-703, the same code as
+section 3. It lists model downloads as a gap; section 2.2 has since read them (the first-start Hugging Face download).
+It adds no default, network call, outside write, licence point or install step that this page lacks.
 
 ## What was not reviewed
 

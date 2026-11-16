@@ -28,7 +28,9 @@ What follows describes one revision of the text; it is not a judgement of the au
 
 - **A second read, not a fresh audit.** A first reviewer (an AI assistant) read this revision on 2026-11-11. The second
   reviewer re-checked that reviewer's findings against the same revision. **The first reviewer's full report was not
-  available to the second reviewer, only a shortened edition of it.** Where the readings differ, both are given.
+  available to the second reviewer, only a shortened edition of it.** Where the readings differ, both are given. The
+  full report was compared with this page on 2026-11-16
+  ([From the long original](#from-the-long-original-2026-11-16)).
 - **As text.** The revision list came from the GitHub gist commits API; the text was read at the pinned revision's raw
   URL. The gist metadata endpoint returned server errors on the day, so the file list was not read directly: the
   revision's change count (+75 −0) matches this one 75-line file.
@@ -94,6 +96,12 @@ What follows describes one revision of the text; it is not a judgement of the au
 The file is written to be handed to an agent (`:5`, `:75`: *"share it with your LLM agent … Your LLM can figure out the
 rest"*). It does not tell an agent to fetch a URL, change settings, send data anywhere or skip a check. It names
 third-party tools (`:53` qmd; `:57-61` Obsidian, Marp, Dataview) that were not reviewed.
+
+## From the long original (2026-11-16)
+
+On 2026-11-16 the first reviewer's full report (the long original) was compared with this page by an AI helper
+(Claude Code). **It agrees with every finding here.** It left the time of day of the revision open; this page takes
+`16:25:13Z` from the gist commits API. Its other additions are advice for an adopter, not statements about the text.
 
 ## What was not reviewed
 
