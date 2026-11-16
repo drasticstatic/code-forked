@@ -43,7 +43,9 @@ The fifteen below were first read by another reviewer on 2026-11-11, who asked f
 anything was published. Each page here is that second read: every finding of the first read was checked again
 against the same revision and marked confirmed, not confirmed, or could not be checked, and where the two readings
 differ both are given. The second reviewer had a shortened edition of the first report, not the whole of it; each
-page says so. We do not keep a fork of any of these, and none was found installed on the one machine checked that
+page says so. On 2026-11-16 the whole first report was compared too: each page now ends with a dated section, *From
+the long original*, saying what it added (seven pages) or that it agreed (eight). Two corrections are on the gstack
+page. We do not keep a fork of any of these, and none was found installed on the one machine checked that
 day. One exception to read carefully: Claude's own apps deliver skills with some of the same names as those in
 `anthropics/skills`, through their own channel, and those copies were not compared with the revision reviewed here.
 
@@ -87,3 +89,5 @@ What the library does next, in order. Each step is a read or a record; none of t
    second look beside the text review, never in place of it.
 6. **Antivirus receipts.** The two forks' front doors still have no receipt for their pinned revisions. The scan is a
    manual step by the owner; each receipt is written into its front door when it is done.
+7. **Three reads the long originals opened.** Whether gbrain's eight committed native addons match their source
+   (`locks.c`); what COG's browser harness attaches to; what qmd stores in its index.
