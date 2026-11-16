@@ -35,6 +35,7 @@ audits/<project>/<YYYY-MM-DD>_<tag>_<short commit>.md
 |---|---|---|---|
 | free-claude-code ([upstream](https://github.com/Alishahryar1/free-claude-code), [our fork](https://github.com/drasticstatic/free-claude-code)) | `v6.19.6`, `da29b69d` | 2026-11-12 | [`free-claude-code/2026-11-12_v6.19.6_da29b69d.md`](./free-claude-code/2026-11-12_v6.19.6_da29b69d.md) |
 | BASE, the `base` tool ([upstream](https://github.com/ChristopherKahler/base), [our fork](https://github.com/drasticstatic/base)) | `v0.16.0`, `a37b9a8f` | 2026-11-12 | [`base/2026-11-12_v0.16.0_a37b9a8f.md`](./base/2026-11-12_v0.16.0_a37b9a8f.md) |
+| REA, "Reverse Engineer Anything" ([upstream](https://github.com/morluto/rea); no fork yet) | `rea-agents-6.9.0`, `d74549e4` | 2026-11-16 | [`rea/2026-11-16_rea-agents-6.9.0_d74549e4.md`](./rea/2026-11-16_rea-agents-6.9.0_d74549e4.md) |
 
 ## Second reads
 
@@ -63,3 +64,26 @@ day. One exception to read carefully: Claude's own apps deliver skills with some
 | Superpowers ([upstream](https://github.com/obra/superpowers)) | `v7.0.2`, `22f0b463` | 2026-11-13 | [`obra-superpowers/2026-11-13_v7.0.2_22f0b463.md`](obra-superpowers/2026-11-13_v7.0.2_22f0b463.md) |
 | The official Obsidian agent skills ([upstream](https://github.com/obsidianmd/obsidian-skills)) | `39812773`, no tag | 2026-11-13 | [`obsidian-skills/2026-11-13_untagged_39812773.md`](obsidian-skills/2026-11-13_untagged_39812773.md) |
 | Open Second Brain by its contributors ([upstream](https://github.com/itechmeat/open-second-brain)) | `233b91d1`, no tag | 2026-11-13 | [`open-second-brain/2026-11-13_untagged_233b91d1.md`](open-second-brain/2026-11-13_untagged_233b91d1.md) |
+
+## Next (2026-11-16)
+
+What the library does next, in order. Each step is a read or a record; none of them moves a fork by itself.
+
+1. **A fork-staleness report.** For each fork: its pin, the upstream commits and tags since, and any published
+   advisory against the pinned revision, read from GitHub as data. It says how far behind each fork is; it merges
+   nothing.
+2. **Dependency pull requests on forks.** GitHub opens automated dependency pull requests on a fork too, and merging
+   one moves the fork off its reviewed revision. Each gets a review first, or those updates are switched off for
+   that fork.
+3. **Two MCP servers that start without a version.** Firecrawl's and 21st.dev's servers are started with `npx` and no
+   version, so a session can run a release nobody has read. Review the current release of each and write an
+   exact-version launch line beside the review; whether to switch is the owner's call.
+4. **REA: the package that runs.** The review above read the source and the skill, not the npm package
+   `rea-agents@6.9.0`. Read that package (or build it from a reviewed checkout) and check its provenance attestation
+   before REA is used, then pin a public fork at `d74549e4` with its front door.
+5. **Second looks with REA.** Several reviews list a compiled or bundled piece as not reviewed, such as BASE's
+   prebuilt dashboard bundle and whether it matches its source. Once REA is pinned, its static JavaScript and archive
+   tools, which need no analysis engine and no Apple developer tools, can compare such a piece with its source: a
+   second look beside the text review, never in place of it.
+6. **Antivirus receipts.** The two forks' front doors still have no receipt for their pinned revisions. The scan is a
+   manual step by the owner; each receipt is written into its front door when it is done.
